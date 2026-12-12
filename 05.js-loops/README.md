@@ -1,34 +1,38 @@
 # javascript Loops
 
-> while : 
+**A loop is a programming structure that executes a block of code multiple times.**
 
-> do while
+## Types of JavaScript Loops
 
-> for
+## Traditional loops
 
-> for in
+- for
+- while
+- do...while
 
-> for of
+## Collection iteration
 
-```
-<script>
-        const persons = [
-            { name: 'John', age: 30, job: 'developer' },
-            { name: 'Jane', age: 25, job: 'designer' },
-            { name: 'Bob', age: 35, job: 'manager' }
-        ];
+- for...of
+- for...in
+- forEach()
 
-        for (let person in persons) {
-            // console.log(person.name, person.age, person.job);
-            console.log(persons[person].name);
-        }
+## Advanced iteration
 
-    </script>
-```
+- map()
+- filter()
+- reduce()
 
-## forEach
+## Special iteration
 
-```
+- break
+- continue
+- Nested loops
+
+
+
+## forEach Example
+
+```html
 <p id="demo"></p>
 
 <script>
